@@ -28,6 +28,29 @@ The project will focus on building a practical, user-focused application using m
 
 The development environment and repository structure are currently being established.
 
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (LTS version recommended)
+- [Git](https://git-scm.com/)
+
+### Installation
+
+```bash
+git clone https://github.com/<your-username>/ai-capstone.git
+cd ai-capstone
+npm install
+```
+
+### Running the Project
+
+```bash
+npm run dev
+```
+
+> Note: The application scaffold is still being set up, so these commands will be finalized as the Next.js project is initialized.
+
 ## Development Approach
 
 AI-assisted development will be used throughout the project for planning, implementation, testing, debugging, documentation, and code review.
