@@ -61,3 +61,12 @@ Keep commits focused and meaningful.
 - Never commit `.env` files.
 - Do not make destructive changes without confirmation.
 - Do not remove working functionality unless explicitly requested.
+## Development Workflow
+
+For each task:
+
+1. Understand the requirement before changing code.
+2. Inspect relevant existing files.
+3. Make the smallest appropriate change.
+4. Test the affected functionality.
+5. Review the final changes before committing.
